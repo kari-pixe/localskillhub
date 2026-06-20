@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Skill Hub - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <h1><i class="fa-solid fa-people-group"></i> Local Skill Hub</h1>
+        <nav>
+            <a href="login.html"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+            <a href="signup.html"><i class="fa-solid fa-user-plus"></i> Sign Up</a>
+            <a href="jobs.php"><i class="fa-solid fa-briefcase"></i> Find Jobs</a>
+            <a href="about.html"><i class="fa-solid fa-circle-info"></i> About</a>
+            <a href="feedback.php"><i class="fa-solid fa-comments"></i> Feedback</a>
+            <a href="job_alerts.html"><i class="fa-solid fa-bell"></i> Job Alerts</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-bottom:1rem;">
+                <circle cx="60" cy="60" r="60" fill="#14b8a6" fill-opacity="0.15"/>
+                <circle cx="60" cy="60" r="40" fill="#2563eb" fill-opacity="0.18"/>
+                <circle cx="60" cy="60" r="25" fill="#fbbf24" fill-opacity="0.25"/>
+            </svg>
+            <h2>Connecting Local Talent with Opportunity</h2>
+            <p>Find jobs or hire skilled workers in your area easily and securely.</p>
+            <!-- Smart Search Bar -->
+            <form action="jobs.php" method="get" class="search-form d-flex flex-wrap justify-content-center align-items-center" style="background:rgba(255,255,255,0.9);border-radius:2rem;box-shadow:0 2px 12px #2563eb22;padding:1.2rem 1.5rem;max-width:700px;margin:2rem auto 0 auto;gap:1rem;">
+                <input type="text" name="search" class="form-control" placeholder="Keyword (e.g. plumber, electrician)" style="max-width:180px;">
+                <select name="job_type" class="form-select" style="max-width:150px;">
+                    <option value="">Job Type</option>
+                    <option value="Full-time">Full-time</option>
+                    <option value="Part-time">Part-time</option>
+                    <option value="Contract">Contract</option>
+                    <option value="Internship">Internship</option>
+                </select>
+                <input type="text" name="location" class="form-control" placeholder="Location" style="max-width:150px;">
+                <button type="submit" class="btn btn-primary" style="background:linear-gradient(90deg,#2563eb 60%,#14b8a6 100%);color:#fff;font-weight:700;border-radius:2rem;padding:0.7rem 2rem;font-size:1.1rem;box-shadow:0 2px 8px #2563eb22;"><i class="fa-solid fa-magnifying-glass"></i> Search Jobs</button>
+            </form>
+        </section>
+        <section class="features" style="display:flex;justify-content:center;gap:2rem;margin:2.5rem 0 1.5rem 0;flex-wrap:wrap;">
+            <div style="text-align:center;max-width:220px;animation:fadeInUp 1.2s;">
+                <i class="fa-solid fa-magnifying-glass fa-2x" style="color:#2563eb;"></i>
+                <h4>Easy Job Search</h4>
+                <p>Browse and filter jobs by skill, location, and more.</p>
+            </div>
+            <div style="text-align:center;max-width:220px;animation:fadeInUp 1.4s;">
+                <i class="fa-solid fa-briefcase fa-2x" style="color:#14b8a6;"></i>
+                <h4>Post Jobs Instantly</h4>
+                <p>Employers can post jobs and find the right talent quickly.</p>
+            </div>
+            <div style="text-align:center;max-width:220px;animation:fadeInUp 1.6s;">
+                <i class="fa-solid fa-user-check fa-2x" style="color:#fbbf24;"></i>
+                <h4>Verified Workers</h4>
+                <p>Workers can build profiles and get noticed by top employers.</p>
+            </div>
+        </section>
+        <section id="about">
+            <h3>How It Works</h3>
+            <ol style="max-width:600px;margin:0 auto 1.5rem auto;padding-left:1.2rem;">
+                <li><b>Sign Up</b> as a worker or employer.</li>
+                <li><b>Post or Search Jobs</b> based on your needs.</li>
+                <li><b>Apply or Hire</b> with a single click.</li>
+                <li><b>Manage your profile</b> and applications easily.</li>
+            </ol>
+            <p style="text-align:center;">Local Skill Hub is a platform for workers and employers to connect, post jobs, and find talent in their local area. Whether you're looking for work or need to hire, our portal makes it simple and effective.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Local Skill Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html> 

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Local Skill Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="form-container" style="animation:fadeInDown 1.2s;">
+        <h2><i class="fa-solid fa-right-to-bracket"></i> Login</h2>
+        <form id="loginForm">
+            <div style="position:relative;">
+                <i class="fa-solid fa-envelope" style="position:absolute;left:12px;top:18px;color:#2563eb;"></i>
+                <input type="email" name="email" placeholder="Email" required style="padding-left:2.2rem;">
+            </div>
+            <div style="position:relative;">
+                <i class="fa-solid fa-lock" style="position:absolute;left:12px;top:18px;color:#2563eb;"></i>
+                <input type="password" name="password" placeholder="Password" required style="padding-left:2.2rem;">
+            </div>
+            <div style="position:relative;">
+                <i class="fa-solid fa-user" style="position:absolute;left:12px;top:18px;color:#2563eb;"></i>
+                <select name="type" required style="padding-left:2.2rem;">
+                    <option value="worker">Worker</option>
+                    <option value="employer">Employer</option>
+                </select>
+            </div>
+            <button type="submit"><i class="fa-solid fa-right-to-bracket"></i> Login</button>
+        </form>
+        <p style="text-align:center;">Don't have an account? <a href="signup.html">Sign up</a></p>
+        <div id="loginMessage"></div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Local Skill Hub. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 

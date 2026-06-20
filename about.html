@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Local Skill Hub</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(90deg, #2563eb 60%, #14b8a6 100%);
+            color: #fff;
+            padding: 3rem 0 2rem 0;
+            text-align: center;
+            border-bottom-left-radius: 2rem;
+            border-bottom-right-radius: 2rem;
+            position: relative;
+        }
+        .about-hero h1 {
+            font-size: 2.7rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+        .about-hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 1.5rem auto;
+        }
+        .about-feature-card {
+            background: linear-gradient(120deg, #e0f7fa 60%, #e3eaff 100%);
+            border-radius: 1.5rem;
+            box-shadow: 0 2px 12px #2563eb22;
+            padding: 2rem 1.5rem;
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        .about-feature-card i {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #2563eb;
+        }
+        .about-section-title {
+            color: #14b8a6;
+            font-weight: 700;
+            margin-top: 2.5rem;
+            margin-bottom: 1.2rem;
+            text-align: center;
+        }
+        .about-timeline {
+            position: relative;
+            margin: 2.5rem 0 2rem 0;
+        }
+        .about-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #2563eb 0%, #14b8a6 100%);
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+        .about-timeline-step {
+            position: relative;
+            width: 50%;
+            padding: 1.5rem 2rem;
+            box-sizing: border-box;
+        }
+        .about-timeline-step.left {
+            left: 0;
+            text-align: right;
+        }
+        .about-timeline-step.right {
+            left: 50%;
+            text-align: left;
+        }
+        .about-timeline-step .icon {
+            background: #fff;
+            color: #2563eb;
+            border-radius: 50%;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.7rem;
+            box-shadow: 0 2px 8px #2563eb22;
+            margin: 0 auto 0.7rem auto;
+        }
+        @media (max-width: 900px) {
+            .about-timeline-step, .about-timeline-step.left, .about-timeline-step.right {
+                width: 100%;
+                left: 0;
+                text-align: left;
+                padding: 1.5rem 1rem;
+            }
+            .about-timeline::before {
+                left: 24px;
+            }
+        }
+    </style>
+</head>
+<body style="background:#f4f7fb;">
+    <header class="about-hero">
+        <h1><i class="fa-solid fa-circle-info"></i> About Local Skill Hub</h1>
+        <p>Empowering local communities by connecting skilled workers and employers. Our mission is to make job discovery and hiring easy, affordable, and trustworthy for everyone.</p>
+        <nav style="margin-top:1rem;">
+            <a href="index.html" style="color:#fff;margin:0 1.2rem;font-weight:600;text-decoration:none;"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="jobs.php" style="color:#fff;margin:0 1.2rem;font-weight:600;text-decoration:none;"><i class="fa-solid fa-briefcase"></i> Find Jobs</a>
+            <a href="login.html" style="color:#fff;margin:0 1.2rem;font-weight:600;text-decoration:none;"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+        </nav>
+    </header>
+    <main class="container my-5">
+        <h2 class="about-section-title">Why Local Skill Hub?</h2>
+        <div class="row g-4 justify-content-center mb-4">
+            <div class="col-md-4">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-users"></i>
+                    <h5>Digital Presence for Workers</h5>
+                    <p>Daily wage workers (plumbers, carpenters, electricians, tailors, etc.) can register and showcase their skills, location, and contact info.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-handshake"></i>
+                    <h5>Easy Hiring for Employers</h5>
+                    <p>Employers can quickly find, contact, and hire local talent for their needs.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <h5>Community Verification</h5>
+                    <p>Workers can be verified by their community or locality for added trust and credibility.</p>
+                </div>
+            </div>
+        </div>
+        <h2 class="about-section-title">Key Features</h2>
+        <div class="row g-4 justify-content-center mb-4">
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <h6>Job Listings & Applications</h6>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <h6>Worker Discovery & Direct Contact</h6>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-star"></i>
+                    <h6>Company Reviews & Ratings</h6>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h6>Salary Insights & Interview Questions</h6>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 justify-content-center mb-4">
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-building"></i>
+                    <h6>Employer Branding & Company Profiles</h6>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="about-feature-card">
+                    <i class="fa-solid fa-mobile-alt"></i>
+                    <h6>Mobile-friendly, Modern Design</h6>
+                </div>
+            </div>
+        </div>
+        <h2 class="about-section-title">How It Works</h2>
+        <div class="about-timeline">
+            <div class="about-timeline-step left">
+                <div class="icon"><i class="fa-solid fa-user-plus"></i></div>
+                <h6>Sign Up</h6>
+                <p>Register as a worker or employer and create your profile.</p>
+            </div>
+            <div class="about-timeline-step right">
+                <div class="icon"><i class="fa-solid fa-briefcase"></i></div>
+                <h6>Post or Search Jobs</h6>
+                <p>Employers post jobs, workers search and apply for jobs in their area.</p>
+            </div>
+            <div class="about-timeline-step left">
+                <div class="icon"><i class="fa-solid fa-hand-pointer"></i></div>
+                <h6>Apply or Hire</h6>
+                <p>Workers apply with one click, employers review and hire the best fit.</p>
+            </div>
+            <div class="about-timeline-step right">
+                <div class="icon"><i class="fa-solid fa-user-gear"></i></div>
+                <h6>Manage Profile & Applications</h6>
+                <p>Track your applications, manage your profile, and grow your career or business.</p>
+            </div>
+        </div>
+        <h2 class="about-section-title">Our Vision</h2>
+        <div class="about-feature-card" style="background:linear-gradient(120deg,#e3eaff 60%,#fbbf24 100%);">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h5>Building Stronger Communities</h5>
+            <p>We believe in the power of local connections. By bridging the gap between skilled workers and those who need their services, we help build stronger, more resilient neighborhoods and create new opportunities for everyone.</p>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2025 Local Skill Hub. All rights reserved.</p>
+    </footer>
+</body>
+</html> 

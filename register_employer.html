@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register as Employer - Local Skill Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container" style="animation:fadeInDown 1.2s;">
+        <h2>Sign Up as Employer</h2>
+        <form id="signupForm">
+            <input type="text" name="name" placeholder="Full Name / Company Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <input type="text" name="phone" placeholder="Phone">
+            <input type="text" name="location" placeholder="Location">
+            <input type="hidden" name="type" value="employer">
+            <button type="submit">Sign Up</button>
+        </form>
+        <p style="text-align:center;">Already have an account? <a href="login.html">Login</a></p>
+        <div id="signupMessage"></div>
+    </div>
+    <footer>
+        <p>&copy; 2025 Local Skill Hub. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html> 
